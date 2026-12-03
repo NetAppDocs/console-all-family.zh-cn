@@ -12,15 +12,15 @@ product-family:
   - title: NetApp Console 本地部署
     tags: console-local
   tiles:
-  - title: 了解 NetApp Console 和 NetApp Console 本地部署
+  - title: 比较 NetApp Console 和 NetApp Console 本地部署
     url: intro-family.html
-    summary: 将 NetApp Console 本地部署与 NetApp Console 进行比较。
+    summary: 探索 NetApp Console 本地部署和 NetApp Console 之间的差异。
     tags: all, console, console-local
-  - title: NetApp Console
+  - title: 了解 NetApp Console
     url: "../console-family/index.html"
     summary: 了解 NetApp Console 如何帮助您管理混合云存储环境。
     tags: console, all
-  - title: NetApp Console 本地部署
+  - title: 了解 NetApp Console 本地部署
     url: "../console-local-family/index.html"
     summary: 了解 NetApp Console 本地部署如何从一个安全的控制平面为团队提供本地环境中的智能集群可管理性。
     tags: console-local, all

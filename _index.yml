@@ -22,5 +22,5 @@ product-family:
     tags: console, all
   - title: 了解 NetApp Console 本地部署
     url: "../console-local-family/index.html"
-    summary: 了解 NetApp Console 本地部署如何从一个安全的控制平面为团队提供本地环境中的智能集群可管理性。
+    summary: 了解 NetApp Console 本地部署如何从一个安全的控制平面为本地环境中的团队提供智能机群可管理性。
     tags: console-local, all

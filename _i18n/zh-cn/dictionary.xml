@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetApp 提供了两种运行其统一存储管理平台的方法：NetApp Console 和 NetApp Console 本地部署。两者有着共同的基础，但在架构、连接性、功能范围和运营模式上有所不同。</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console 和 NetApp Console 本地部署</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">全部</block>
-  <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">了解 NetApp Console 如何帮助您管理混合云存储环境。</block>
-  <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">了解 NetApp Console 本地部署如何从一个安全的控制平面为团队提供本地环境中的智能集群可管理性。</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">了解 NetApp Console 本地部署</block>
   <block id="dad0d3e68d548dfae227d7773de88893" category="summary">将 NetApp Console （SaaS） 与 NetApp Console 本地部署进行比较，后者是用于 ONTAP、StorageGRID 和 E-Series 系统的自托管虚拟机（VM）。</block>
   <block id="0987cd93e23263995c645ae66e101eb6" category="admonition">如果您管理云和本地环境，并希望由 NetApp 处理平台基础架构，请选择 NetApp Console。如果您管理大型本地存储环境，并且需要策略驱动的存储管理以及保留在您自己基础架构中的管理流量，请选择 NetApp Console 本地部署。</block>
@@ -79,4 +77,6 @@
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">控制台本地部署 VM</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">管理流量保留在您的环境中，但 AutoSupport 消息、到 Amazon S3 或 Azure Blob 存储的 Backup and Recovery 备份，以及对您配置的大型语言模型端点的请求除外</block>
   <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">探索 NetApp Console 本地部署和 NetApp Console 之间的差异。</block>
+  <block id="dab7430adb983e1aa85bb53341eb54a2" category="sidebar">了解 NetApp Console 如何帮助您管理混合云存储环境。</block>
+  <block id="3f5eb798fc6d1484e3c504b9929eabf6" category="sidebar">了解 NetApp Console 本地部署如何从一个安全的控制平面为本地环境中的团队提供智能机群可管理性。</block>
 </blocks>
